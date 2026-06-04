@@ -1,0 +1,42 @@
+# Entornos virtuales
+venv/
+venv310/
+.env
+.venv/
+
+# Sistema
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Datos pesados
+*.wav
+*.mp3
+*.flac
+*.parquet
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Entornos
+venv/
+.env
+.venv/
+
+# Datos pesados / sensibles
+*.wav
+*.mp3
+*.flac
+*.parquet
+
+# Resultados grandes
+outputs/
+results/
+figures/
+

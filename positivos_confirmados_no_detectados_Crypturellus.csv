@@ -1,0 +1,7 @@
+file,max_similarity,p95_similarity,hits_ge_threshold,best_start,best_end,presence_prob,presence_pred_gmm,presence_pred_rule,presence_pred_combined,presence_label_combined,grabadora,confirmado_positivo,prediccion_modelo,tipo_resultado
+G43_20180606_073000.parquet,0.6338654160499573,0.621535450220108,0,18.0,21.0,0.9999999999983802,1,0,0,Ausencia,SM2,1,0,Positivo confirmado no detectado
+G59_20180630_123200.parquet,0.6220143437385559,0.6167575597763062,0,18.0,21.0,0.999999994743348,1,0,0,Ausencia,SM2,1,0,Positivo confirmado no detectado
+G47_20180702_174500.parquet,0.6563414931297302,0.6427904218435287,0,48.0,51.0,0.5440556037403304,0,0,0,Ausencia,SM4,1,0,Positivo confirmado no detectado
+G46_20180628_232800.parquet,0.6416978240013123,0.6307922452688217,0,54.0,57.0,0.157566462074752,0,0,0,Ausencia,SM4,1,0,Positivo confirmado no detectado
+G54_20180624_181500.parquet,0.6385594010353088,0.6306706577539444,0,12.0,15.0,0.1168050015922868,0,0,0,Ausencia,SM4,1,0,Positivo confirmado no detectado
+G46_20180629_074500.parquet,0.6288323998451233,0.5766620069742203,0,24.0,27.0,0.0481608118079864,0,0,0,Ausencia,SM4,1,0,Positivo confirmado no detectado

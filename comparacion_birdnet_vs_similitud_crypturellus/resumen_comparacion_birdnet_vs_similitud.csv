@@ -1,0 +1,3 @@
+metodo,score_usado,umbral,VP,FN,VN,FP,accuracy,precision,sensibilidad,especificidad,f1
+Embeddings + similitud coseno,max_similarity,0.71,26,2,37,0,0.9692307692307692,1.0,0.9285714285714286,1.0,0.9629629629629629
+BirdNET clasificador directo,birdnet_score,0.1371171474456787,23,5,37,0,0.9230769230769231,1.0,0.8214285714285714,1.0,0.9019607843137255
